@@ -407,7 +407,7 @@ flowchart LR
   with `RECORD_CASSETTES=1` and the keys in ENV, or run them live with `AI_LIVE=1`.
 - CI: `ai-evals.yml` runs the eval datasets against recorded answers on any AI change; the
   `ai-live` label runs the live tests and evals with repository secrets. Its OpenAI key is a
-  Vercel AI Gateway key, so the evals run `openai/gpt-4.1-mini` through
+  Vercel AI Gateway key, so the evals run `openai/gpt-6-luna` through
   `https://ai-gateway.vercel.sh/v1` with OpenAI's prompts, and the transport tests through the
   `vercel/` route.
 - End to end: `test/e2e/ai/` drives categorize (Kilo, Jev and a Jev shadow run), merchant
